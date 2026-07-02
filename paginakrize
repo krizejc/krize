@@ -1,0 +1,22 @@
+KRIZE/
+├── app/
+├── components/
+├── lib/
+├── store/
+├── types/
+├── prisma/
+├── public/
+├── package.json
+├── package-lock.json (o pnpm-lock.yaml)
+├── tsconfig.json
+├── next.config.ts
+├── tailwind.config.ts
+├── postcss.config.mjs
+├── eslint.config.mjs
+└── .gitignore
+node_modules
+.next
+.env
+.env.local
+dist
+build
