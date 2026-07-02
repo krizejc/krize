@@ -72,3 +72,4 @@ Modern full-stack e-commerce platform built with Next.js, TypeScript, Prisma, Po
 git clone https://github.com/YOUR_USERNAME/krize.git
 cd krize
 npm install
+npm run dev
